@@ -52,10 +52,10 @@ Finished
 - Combo and upgrade systems are simple
 ## Credits
 Originally developed during a 48-hour game jam by:
-- [Sealthed](https://github.com/Sealthed) - Game Design (Team Leader)
-- [Zanniefung](https://github.com/Zanniefung) - Game Design
-- [Kieeran](https://github.com/Kieeran) - Game Development
-- [HoangAnh217](https://github.com/HoangAnh217) - Game Development
+- [Sealthed](https://github.com/Sealthed) - Game Designer (Team Leader)
+- [Zanniefung](https://github.com/Zanniefung) - Game Designer
+- [Kieeran](https://github.com/Kieeran) - Game Developer
+- [HoangAnh217](https://github.com/HoangAnh217) - Game Developer
 
 The project was later refined to enhance gameplay mechanics, level design, and overall balance.
 Special thanks to everyone who contributed with feedback, testing, or support during and after the jam.
